@@ -1979,6 +1979,16 @@ no phone again, back was hurting whilst teaching again today. 7 on shoulder pain
 ## 27th nov 2126 
 - **driving today so shoulder pain was 2 consistently, but peaked at an 8. Current pain is a 4, occasional pins and needles type pain in my hand
 
+## 2nd dec 2152
+- **Pain score:** 4 in shoulder, 0 in pressure
+- **Pins and needles score:** 0 in pins
+- **Activity:** at desk
+- **Numbness score:** 0
+- **Activities affected:** N/A
+- **Sleep affected:** N/A
+- **Medication taken:** N/A
+- **Duration of episode:** 30 mins?
+
 ---
 
 ## [Date] [Time]
