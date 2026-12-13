@@ -2019,6 +2019,16 @@ no phone again, back was hurting whilst teaching again today. 7 on shoulder pain
 - **Medication taken:** N/A
 - **Duration of episode:** 30 mins 
 
+## 13th dec 0049
+- **Pain score:** 6 in shoulder and 0 in pressure
+- **Pins and needles score:** 0
+- **Activity:** on computer at desk
+- **Numbness score:** 0
+- **Activities affected:** N/A
+- **Sleep affected:** N/A
+- **Medication taken:** N/A
+- **Duration of episode:** 20 mins? Did happen earlier at resteraunt
+
 ---
 
 ## [Date] [Time]
