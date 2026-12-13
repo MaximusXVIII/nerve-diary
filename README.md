@@ -2029,6 +2029,16 @@ no phone again, back was hurting whilst teaching again today. 7 on shoulder pain
 - **Medication taken:** N/A
 - **Duration of episode:** 20 mins? Did happen earlier at resteraunt
 
+## 1524
+- **Pain score:** 4 in shoulder and 0 in pressur
+- **Pins and needles score:** 0
+- **Activity:** in car driving
+- **Numbness score:** 0
+- **Activities affected:** N/A
+- **Sleep affected:** N/A
+- **Medication taken:** N/A
+- **Duration of episode:** 30 mins?
+
 ---
 
 ## [Date] [Time]
