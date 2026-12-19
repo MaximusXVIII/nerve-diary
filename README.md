@@ -2039,6 +2039,17 @@ no phone again, back was hurting whilst teaching again today. 7 on shoulder pain
 - **Medication taken:** N/A
 - **Duration of episode:** 30 mins?
 
+## 19th dec 0800
+- **Pain score:** 5 score for shoulder from carrying bags but on the otherside so unsure how this side hurts. 0 on pressure
+- **Pins and needles score:** 0
+- **Activity:** carrying bags
+- **Numbness score:** 0
+- **Activities affected:** N/A
+- **Sleep affected:** N/A
+- **Medication taken:** N/A
+- **Duration of episode:** 10 mins
+
+
 ---
 
 ## [Date] [Time]
