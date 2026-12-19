@@ -2049,7 +2049,15 @@ no phone again, back was hurting whilst teaching again today. 7 on shoulder pain
 - **Medication taken:** N/A
 - **Duration of episode:** 10 mins
 
-
+## 1719
+- **Pain score:** 6 in shoulder, 0 pressure
+- **Pins and needles score:** 2 to 3 intermittent whilst sitting down in cinema
+- **Activity:** in cinema
+- **Numbness score:** 0 
+- **Activities affected:** N/A
+- **Sleep affected:** N/A
+- **Medication taken:** N/A
+- **Duration of episode:** since watching films in cinema over 6 hours
 ---
 
 ## [Date] [Time]
