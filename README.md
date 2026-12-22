@@ -2058,6 +2058,17 @@ no phone again, back was hurting whilst teaching again today. 7 on shoulder pain
 - **Sleep affected:** N/A
 - **Medication taken:** N/A
 - **Duration of episode:** since watching films in cinema over 6 hours
+
+## 22nd dec 2024
+- **Pain score:** 6 on shoulder pain, 0 in pressure
+- **Pins and needles score:** 0 in pins
+- **Activity:** wrapping presents
+- **Numbness score:** 0
+- **Activities affected:** N/A
+- **Sleep affected:** N/A
+- **Medication taken:** N/A
+- **Duration of episode:** hour, still ongoing
+
 ---
 
 ## [Date] [Time]
