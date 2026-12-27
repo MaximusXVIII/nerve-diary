@@ -2069,6 +2069,10 @@ no phone again, back was hurting whilst teaching again today. 7 on shoulder pain
 - **Medication taken:** N/A
 - **Duration of episode:** hour, still ongoing
 
+## for 25th dec
+- **Notes** While opening gifts noted pain in shoulder area as per usual. 
+
+
 ---
 
 ## [Date] [Time]
